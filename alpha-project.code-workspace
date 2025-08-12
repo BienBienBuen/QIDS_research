@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "../GitHub/alpha-project"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../../project/abides"
+		}
+	],
+	"settings": {}
+}
